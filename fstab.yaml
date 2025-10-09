@@ -1,0 +1,5 @@
+mountpoints:
+  /:
+    url: "https://author-p131558-e1552862.adobeaemcloud.com/bin/franklin.delivery/adobe-rnd/aem-boilerplate-forms/main"
+    type: "markup"
+    suffix: ".html"
